@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 460" role="img" aria-label="Chess knight illustration">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a3d160"/><stop offset="1" stop-color="#4f7f2c"/></linearGradient>
+    <linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a4641"/><stop offset="1" stop-color="#2b2926"/></linearGradient>
+  </defs>
+  <ellipse cx="200" cy="420" rx="160" ry="22" fill="#000" opacity=".35"/>
+  <rect x="60" y="370" width="280" height="40" rx="10" fill="url(#b)"/>
+  <rect x="85" y="340" width="230" height="36" rx="8" fill="url(#b)"/>
+  <path d="M110 342c-6-70 18-120 62-150-48 6-88-18-96-62-8-48 42-98 112-106l20-34 28 38c56 26 84 84 84 158 0 70-14 124-30 156z" fill="url(#g)"/>
+  <path d="M232 70c30 18 52 54 52 108 0 52-8 100-24 164" fill="none" stroke="#2f5a19" stroke-width="6" opacity=".35"/>
+  <circle cx="220" cy="118" r="11" fill="#262421"/>
+  <circle cx="223" cy="115" r="3.5" fill="#fff"/>
+  <path d="M120 150c20 8 40 4 58-12" fill="none" stroke="#2f5a19" stroke-width="6" stroke-linecap="round" opacity=".5"/>
+</svg>

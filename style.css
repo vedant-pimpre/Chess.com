@@ -1,0 +1,169 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #262421;
+  color: white;
+}
+
+a {
+  color: white;
+  text-decoration: none;
+}
+
+/* Buttons */
+.btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.green { background-color: #81b64c; }
+.dark { background-color: #3d3a37; }
+.big { padding: 15px 35px; font-size: 20px; }
+
+.green:hover { background-color: #95c75d; }
+.dark:hover { background-color: #55514d; }
+
+/* Navigation bar */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1f1d1b;
+  padding: 12px 60px;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+}
+
+nav ul a:hover {
+  color: #81b64c;
+}
+
+/* Hero */
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.hero h1 {
+  font-size: 60px;
+}
+
+.hero p {
+  font-size: 20px;
+  color: #b8b5b1;
+  margin: 20px 0 30px;
+}
+
+/* Board section */
+.board-section {
+  background-color: #1f1d1b;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.board-section p {
+  color: #b8b5b1;
+  margin: 10px 0 20px;
+}
+
+#board {
+  display: grid;
+  grid-template-columns: repeat(8, 70px);
+  width: 560px;
+  margin: 0 auto 20px;
+}
+
+.square {
+  width: 70px;
+  height: 70px;
+  font-size: 48px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+.light { background-color: #eeeed2; }
+.dark-sq { background-color: #769656; }
+.selected { background-color: #f6f669; }
+
+.white-piece { color: white; text-shadow: 0 0 3px black; }
+.black-piece { color: black; }
+
+/* Features */
+.features {
+  text-align: center;
+  padding: 60px;
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.card {
+  flex: 1;
+  background-color: #312e2b;
+  padding: 30px;
+  border-radius: 10px;
+}
+
+.card p {
+  color: #b8b5b1;
+  margin-top: 10px;
+}
+
+.card:hover {
+  background-color: #3d3a37;
+  transform: translateY(-5px);
+}
+
+/* Call to action */
+.cta {
+  background-color: #5d8b34;
+  text-align: center;
+  padding: 70px 20px;
+}
+
+.cta p {
+  margin: 10px 0 25px;
+}
+
+/* Footer */
+footer {
+  background-color: #1f1d1b;
+  text-align: center;
+  padding: 30px;
+}
+
+.footer-links {
+  margin-bottom: 15px;
+}
+
+.footer-links a {
+  margin: 0 15px;
+  color: #b8b5b1;
+}
+
+.footer-links a:hover {
+  color: #81b64c;
+}
+
+footer p {
+  color: #b8b5b1;
+  font-size: 14px;
+}

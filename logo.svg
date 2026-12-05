@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="KnightMoves logo">
+  <rect width="64" height="64" rx="14" fill="#81b64c"/>
+  <path d="M22 50h22v-5H22zM26 44c0-6 1-9 4-12-6 1-10-2-11-7 0-5 5-11 14-12l2-4 3 4c6 3 9 9 9 17 0 5-1 10-2 14z" fill="#262421"/>
+  <circle cx="33" cy="24" r="2" fill="#81b64c"/>
+</svg>
